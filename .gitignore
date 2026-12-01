@@ -1,0 +1,6 @@
+codes.txt
+free-proxy-list.txt
+*.env
+.env
+__pycache__/
+*.pyc
